@@ -1,0 +1,195 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+    body {
+      background-color: #404040;
+      color: #ffffff;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 10%;
+      background: rgb(40, 40, 40);
+      box-shadow: 0 2px 8px rgba(30, 30, 30, 0.05);
+      position: sticky;
+      top: 0;
+      
+    }
+    nav .logo {
+      font-size: 30px;
+      font-weight: 800;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.5rem;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 600;
+      margin-top: 50px;
+    }
+    header {
+      background: url('pokerpics/playing-cards-chips-dark-background-poker-concept-selective-focus-casino-concept_973101-379.avif') center/cover;
+      height: 500px;
+      display: flex;
+      align-items: center;
+      padding: 0 10%;
+      color: white;
+    }
+    .hero-text {
+      max-width: 500px;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 2rem;
+      border-radius: 12px;
+    }
+    .hero-text h1 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    .hero-text button {
+      padding: 0.75rem 1.5rem;
+      background: #000;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      padding: 2rem 10%;
+      background: rgb(30, 30, 30);
+      text-align: center;
+    }
+
+    .frame{
+      background-image: url(pokerpics/poker-chips-and-fire-on-a-black-background-photo.jpg);
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      padding: 30px;
+      border-radius: 20px;
+    }
+    .stats div {
+      flex: 1;
+    }
+    .PLAY-section, .BP-section, .money-section {
+      padding: 50px;
+    }
+    .PLAY-section h2, .BP-section h2, .money-section h2 {
+      margin-bottom: 30px;
+    }
+    .PLAY-boxes, .BP-boxes, .money-options {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+    }
+    .PLAY-box, .BP-box, .box1 {
+      background: rgb(0, 0, 0);
+      padding: 1.5rem;
+      border-radius: 12px;
+      flex: 1;
+      min-width: 200px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+.PLAY-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+
+    .BP-box1{
+        background-image: url(pokerpics/f302776256f6d26685f505fae4f98d18.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        grid-template-rows: repeat(2,1fr);
+        border-radius: 20px;
+        max-width: 300px;
+    }
+
+    .BP-box2{
+        background-image: url(pokerpics/8acef94854c49aab2db1e0f959ce1737.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        grid-template-rows: repeat(2,1fr);
+        border-radius: 20px;
+        max-width: 270px;
+    }
+    .ins{
+    margin: 20px;
+  color: #000000;
+  text-align: center;
+  text-shadow:
+  0 0 20px rgb(255, 0, 0),
+    0 0 40px rgb(255, 0, 0); 
+    
+ }
+
+    .BP-box3{
+        background-image: url(pokerpics/cb6f3ced06e89da76c1af4e2b52536d3.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        grid-template-rows: repeat(2,1fr);
+        border-radius: 20px;
+        max-width: 270px;
+        color: black;
+    
+    }
+
+        .BP-box4{
+        background-image: url(pokerpics/téléchargement\ \(2\).jfif);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        grid-template-rows: repeat(2,1fr);
+        border-radius: 20px;
+        max-width: 270px;
+        color: black;
+    }
+
+    .box2{
+      padding: 1.5rem;
+      border-radius: 12px;
+      flex: 1;
+      min-width: 200px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      background-color: #282525;
+      color: white;
+      background-image: url(pokerpics/young-friends-playing-poker-party-home-games-indoor-fun-girl-guy-sitting-table-activities-concept-gambling-card-126109467.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+    }
+
+    
+.PLAY-link {
+    text-decoration: none; 
+      color: inherit;
+}
+
+.money-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
